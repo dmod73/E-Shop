@@ -37,11 +37,14 @@ else
 }
 
 @code {
+
     private WeatherForecast[]? forecasts;
+    private string[]? values;
 
     protected override async Task OnInitializedAsync()
     {
-        forecasts = await Http.GetFromJsonAsync<WeatherForecast[]>("sample-data/weather.json");
+        values = await Http.GetFromJsonAsync<string[]>("https://localhost:5001/api/casemanager");
+        var gg = 2;
     }
 
     public class WeatherForecast
