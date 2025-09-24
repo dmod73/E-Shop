@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleMDB", "SimpleMDB.csproj", "{28F62081-029D-CD77-E629-69C170D5E6EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28F62081-029D-CD77-E629-69C170D5E6EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28F62081-029D-CD77-E629-69C170D5E6EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28F62081-029D-CD77-E629-69C170D5E6EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28F62081-029D-CD77-E629-69C170D5E6EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7F45DFEE-DF0A-42AC-9931-7687B99E7A7B}
+	EndGlobalSection
+EndGlobal
