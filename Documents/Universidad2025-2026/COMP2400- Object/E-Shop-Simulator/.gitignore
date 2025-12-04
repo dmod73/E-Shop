@@ -1,0 +1,32 @@
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET
+*.cache
+project.lock.json
+
+# Configuration files with secrets
+.config/
+.codex/
+.conda/
+.dbvis/
+.dotnet/
+.docker/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# User-specific files
+.bash_history
+.boto
+.angular-config.json
